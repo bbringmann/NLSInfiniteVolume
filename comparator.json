@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Comparator.Challenge",
+  "solution_module": "Comparator.Solution",
+  "theorem_names": [
+    "InfiniteVolume.gibbs_characterization",
+    "InfiniteVolume.gibbs_tail_estimate",
+    "InfiniteVolume.exists_gibbs_coupling",
+    "InfiniteVolume.periodic_flow",
+    "InfiniteVolume.invariant_gibbs_dynamics"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

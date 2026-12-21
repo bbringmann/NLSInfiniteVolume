@@ -1,0 +1,88 @@
+%%%%%%%%%%%%%%%%%% Packages %%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[dvipsnames,table]{xcolor}
+\usepackage{xparse}							%Multiple optional arguments
+\usepackage{xstring}							
+\usepackage{ifthen}
+
+
+
+%Tikz and Libraries
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usetikzlibrary{shapes.misc}
+\usetikzlibrary{shapes.symbols}
+\usetikzlibrary{decorations}
+\usetikzlibrary{decorations.markings}
+\usetikzlibrary{decorations.pathmorphing}
+\usetikzlibrary{arrows.meta}
+\usetikzlibrary{fit,backgrounds} %background layers on flowmap 
+
+
+%%% Symbol color %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 
+\colorlet{symbols}{black}
+
+%%%%%%%%%%%%%%%%%%% Stored Sizes %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Dots and box
+\newcommand{\dotsize}{1mm}
+
+%Offsets
+\newcommand{\frequencyxoffset}{0}
+\newcommand{\frequencyyoffset}{1mm}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%% Tikzset: Dots and arrows %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Dots 
+\tikzset{
+	blackdot/.style={thick,circle,draw=black, fill=white, inner sep=\dotsize},
+    blackfulldot/.style={thick,circle,draw=black, fill=black, inner sep=\dotsize}
+}
+
+
+%Arrows
+\tikzset{
+	heat/.style={thick, black},
+	dheat/.style={line width=2pt,black}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%% Stochastic diagrams	 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+%Command \linear
+%Syntax: \linear[sub-script]
+%Parameters:
+%frequency-truncation: N, \leqN, etc.
+%raise/lower: r or l. 
+%index: i,j,k, etc. 
+
+
+\newcommand{\linearbaseline}{1.5pt}
+\newcommand{\linearscale}{0.35}
+\newcommand{\linearnodescale}{0.5}
+
+\NewDocumentCommand{\linear}{O{}}{
+		\tikz[baseline=\linearbaseline,scale=\linearscale,every node/.style={scale=\linearnodescale},draw=symbols]{
+		\coordinate (A) at (0,0) {};
+ 		\node[blackdot] (B) at (0,0.8) {};
+		\draw[heat] (A) -- (B);
+            \node[right] at (\frequencyxoffset,\frequencyyoffset) {\Large $#1$};
+}}
+
+\NewDocumentCommand{\lineardif}{O{}}{
+		\tikz[baseline=\linearbaseline,scale=\linearscale,every node/.style={scale=\linearnodescale},draw=symbols]{
+		\coordinate (A) at (0,0) {};
+ 		\node[blackfulldot] (B) at (0,0.8) {};
+		\draw[heat] (A) -- (B);
+            \node[right] at (\frequencyxoffset,\frequencyyoffset) {\Large $#1$};
+}}

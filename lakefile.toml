@@ -1,0 +1,28 @@
+name = "InfiniteVolume"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["InfiniteVolume"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+# Frozen anchor files begin with a FROZEN_ANCHOR_PREFIX_BEGIN marker comment and the project
+# uses no Mathlib-style copyright headers, so the header style linter is disabled.
+weak.linter.style.header = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0-rc2"
+
+[[lean_lib]]
+name = "InfiniteVolume"
+globs = ["InfiniteVolume.*"]
+
+# Comparator Challenge and Solution (`comparator.json`). Not a default target: `lake build`
+# builds only the library; `lake comparator` builds these itself.
+[[lean_lib]]
+name = "Comparator"
+globs = ["Comparator.*"]

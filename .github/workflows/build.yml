@@ -1,0 +1,37 @@
+name: Build and axiom audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Free runner disk space
+        run: |
+          set -Eeuo pipefail
+          # Only remove preinstalled, unused SDKs on disposable hosted runners.
+          if [[ "${RUNNER_ENVIRONMENT:-}" == github-hosted ]]; then
+            sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+            sudo docker image prune --all --force > /dev/null || true
+          fi
+          df -h .
+
+      # Installs the pinned toolchain, fetches the Mathlib cache and builds the library.
+      - uses: leanprover/lean-action@v1
+
+      - name: Axiom audit of the main results
+        run: python3 scripts/axiom_audit.py
+
+      - name: Check that the comparator Challenge matches the stated results
+        run: python3 scripts/make_comparator_challenge.py --check

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the paper and this repository. The formalization is by
+  Bjoern Bringmann; the paper it formalizes is joint work of Bjoern Bringmann and Gigliola Staffilani."
+title: "Invariant Gibbs measures for the one-dimensional quintic NLS in infinite volume: a Lean 4 formalization"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/bbringmann/NLSInfiniteVolume"
+authors:
+  - family-names: Bringmann
+    given-names: Bjoern
+preferred-citation:
+  type: article
+  title: "Invariant Gibbs measures for the one-dimensional quintic nonlinear Schrödinger equation in infinite volume"
+  authors:
+    - family-names: Bringmann
+      given-names: Bjoern
+    - family-names: Staffilani
+      given-names: Gigliola
+  doi: "10.48550/arXiv.2505.22478"
+  identifiers:
+    - type: other
+      value: "arXiv:2505.22478"
+  url: "https://arxiv.org/abs/2505.22478"

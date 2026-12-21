@@ -1,0 +1,104 @@
+%Math packages
+\usepackage{amssymb}
+\usepackage{mathabx}
+\usepackage{dsfont}
+\usepackage{verbatim}
+\usepackage[scr=boondoxo]{mathalfa}	
+\usepackage{bbm}
+
+%%%% Amsthm
+\usepackage{amsthm}
+\newtheorem{definition}{Definition}
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{proposition}[definition]{Proposition}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{corollary}[definition]{Corollary}
+\newtheorem{remark}[definition]{Remark}
+\newtheorem{assumption}[definition]{Assumption}
+\newtheorem{condition}[definition]{Condition}
+\newtheorem{hypothesis}[definition]{Hypothesis}
+
+
+%Layout
+\usepackage[letterpaper, margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\linespread{1.1} %Slightly increase the linespread, which makes the typesetting nicer.
+%\setlength{\parindent}{0pt}
+\setcounter{tocdepth}{1}
+% \usepackage{tocloft}
+% \setlength{\cftbeforesecskip}{5pt}
+
+
+%Editing
+\newcommand{\completed}[1]{\textcolor{green}{#1}}
+\newcommand{\todo}[1]{\textcolor{red}{[To Do: #1]}}
+\newcommand{\bjoern}[1]{\textcolor{purple}{[Bjoern: #1]}}
+\newcommand{\gigliola}[1]{\textcolor{blue}{[Gigliola: #1]}}
+
+%Enumeration
+\usepackage{enumitem}
+\numberwithin{equation}{section}
+\numberwithin{definition}{section}
+
+%References 
+\usepackage{hyperref}
+
+
+%%%%%%%%%%%%%%%%%%%%% MATH Commands %%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%Basic math commands
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Zc}{\mathcal{Z}}
+
+
+\newcommand{\dyadic}{2^{\mathbb{N}_0}}
+\newcommand{\loc}{\textup{loc}}
+
+
+%Probability and measures
+\newcommand{\bP}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\cg}{\mathscr{g}}
+\newcommand{\Wasserstein}{\mathbb{W}_1^\theta}
+\DeclareMathOperator{\Law}{Law}
+
+
+%Events 
+\newcommand{\good}{\mathcal{G}}
+\newcommand{\goodind}{\mathcal{G}_{L,T,R}}
+
+%Indicator function
+\newcommand{\ind}{\mathbbm{1}}
+
+%Better union symbol
+\newcommand*{\medcup}{\mathbin{\raisebox{1pt}{\scalebox{0.8}{\ensuremath{\bigcup}}}}}
+\newcommand*{\medcap}{\mathbin{\raisebox{1pt}{\scalebox{0.8}{\ensuremath{\bigcap}}}}}
+
+%Function spaces
+\newcommand{\Cs}{\mathcal{C}}
+\newcommand{\CE}{E}
+\newcommand{\Schwartz}{\mathcal{S}}
+
+%Integration commands
+\newcommand{\ds}{\mathrm{d}s}
+\newcommand{\dt}{\mathrm{d}t}
+\newcommand{\du}{\mathrm{d}u}
+\newcommand{\dv}{\mathrm{d}v}
+\newcommand{\dx}{\mathrm{d}x}
+\newcommand{\dy}{\mathrm{d}y}
+\newcommand{\dz}{\mathrm{d}z}
+
+\newcommand{\dxi}{\mathrm{d}\xi}
+\newcommand{\dgamma}{\mathrm{d}\gamma}
+
+%Skorokhod proof
+\newcommand{\AL}{A^L_{z^L}}

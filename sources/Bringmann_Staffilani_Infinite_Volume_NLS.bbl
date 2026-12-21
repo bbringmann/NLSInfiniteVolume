@@ -1,0 +1,158 @@
+\begin{thebibliography}{BDNY24}
+
+\bibitem[BL22]{BL22}
+N. {Barashkov} and P. {Laarne}.
+\newblock {Invariance of $\phi^4$ measure under nonlinear wave and
+  Schr{\"o}dinger equations on the plane}.
+\newblock arXiv:2211.16111, November 2022.
+
+\bibitem[Bet02]{B02}
+V. Betz.
+\newblock {\em Gibbs measures relative to Brownian motion and Nelson's model}.
+\newblock PhD thesis, Technische Universität München, 2002.
+
+\bibitem[Bil99]{B99}
+P. Billingsley.
+\newblock {\em Convergence of probability measures}.
+\newblock Wiley Series in Probability and Statistics: Probability and
+  Statistics. John Wiley \& Sons, Inc., New York, second edition, 1999.
+\newblock A Wiley-Interscience Publication.
+
+\bibitem[Bou94]{B94}
+J. Bourgain.
+\newblock Periodic nonlinear {S}chr\"{o}dinger equation and invariant measures.
+\newblock {\em Comm. Math. Phys.}, 166(1):1--26, 1994.
+
+\bibitem[Bou00]{B00}
+J. Bourgain.
+\newblock Invariant measures for {NLS} in infinite volume.
+\newblock {\em Comm. Math. Phys.}, 210(3):605--620, 2000.
+
+\bibitem[Bou96]{B96}
+J. Bourgain.
+\newblock Invariant measures for the {$2$}{D}-defocusing nonlinear
+  {S}chr\"{o}dinger equation.
+\newblock {\em Comm. Math. Phys.}, 176(2):421--445, 1996.
+
+\bibitem[BL76]{BL76}
+H.~J. Brascamp and E.~H. Lieb.
+\newblock On extensions of the {B}runn-{M}inkowski and {P}r\'ekopa-{L}eindler
+  theorems, including inequalities for log concave functions, and with an
+  application to the diffusion equation.
+\newblock {\em J. Functional Analysis}, 22(4):366--389, 1976.
+
+\bibitem[BDNY24]{BDNY24}
+B. Bringmann, Y. Deng, A.~R. Nahmod, and H. Yue.
+\newblock Invariant {G}ibbs measures for the three dimensional cubic nonlinear
+  wave equation.
+\newblock {\em Invent. Math.}, 236(3):1133--1411, 2024.
+
+\bibitem[CdS20]{CdS20}
+F. Cacciafesta and A.-S. de~Suzzoni.
+\newblock Invariance of {G}ibbs measures under the flows of {H}amiltonian
+  equations on the real line.
+\newblock {\em Commun. Contemp. Math.}, 22(2):1950012, 39, 2020.
+
+\bibitem[CHKP20]{CHKP20}
+L. Chaichenets, D. Hundertmark, P.~C. Kunstmann, and N. Pattakos.
+\newblock Local well-posedness for the nonlinear {S}chr{\"o}dinger equation in
+  the {I}ntersection of {M}odulation spaces ${M}^s_{p,q}(\mathbb{R}^d)\medcap
+  {M}_{\infty,1}(\mathbb{R}^d)$.
+\newblock In {\em Mathematics of Wave Phenomena}, pages 89--107. Springer
+  International Publishing, 2020.
+
+\bibitem[DNY24]{DNY24}
+Y. Deng, A.~R. Nahmod, and H. Yue.
+\newblock Invariant {G}ibbs measures and global strong solutions for nonlinear
+  {S}chr\"odinger equations in dimension two.
+\newblock {\em Ann. of Math. (2)}, 200(2):399--486, 2024.
+
+\bibitem[DLM19]{DLM19}
+B. Dodson, J. L\"uhrmann, and D. Mendelson.
+\newblock Almost sure local well-posedness and scattering for the 4{D} cubic
+  nonlinear {S}chr\"odinger equation.
+\newblock {\em Adv. Math.}, 347:619--676, 2019.
+
+\bibitem[DSS20]{DSS20}
+B. Dodson, A. Soffer, and T. Spencer.
+\newblock The nonlinear {S}chr\"{o}dinger equation on {$\mathbb{Z}$} and
+  {$\mathbb{R}$} with bounded initial data: examples and conjectures.
+\newblock {\em J. Stat. Phys.}, 180(1-6):910--934, 2020.
+
+\bibitem[DSS21]{DSS21}
+B. Dodson, A. Soffer, and T. Spencer.
+\newblock Global well-posedness for the cubic nonlinear {S}chr\"{o}dinger
+  equation with initial data lying in {$L^p$}-based {S}obolev spaces.
+\newblock {\em J. Math. Phys.}, 62(7):Paper No. 071507, 13, 2021.
+
+\bibitem[FO76]{FO76}
+J.~S. Feldman and K. Osterwalder.
+\newblock The {W}ightman axioms and the mass gap for weakly coupled {$(\Phi
+  ^{4})_{3}$} quantum field theories.
+\newblock {\em Ann. Physics}, 97(1):80--135, 1976.
+
+\bibitem[FKV24]{FKV24}
+J. {Forlano}, R. {Killip}, and M. {Visan}.
+\newblock {Invariant measures for mKdV and KdV in infinite volume}.
+\newblock arXiv:2401.04292, January 2024.
+
+\bibitem[GJ73]{GJ73}
+J. Glimm and A. Jaffe.
+\newblock Positivity of the {$\phi ^{4}_{3}$} {H}amiltonian.
+\newblock {\em Fortschr. Physik}, 21:327--376, 1973.
+
+\bibitem[GH21]{GH21}
+M. Gubinelli and M. Hofmanov\'{a}.
+\newblock A {PDE} construction of the {E}uclidean {$\phi_3^4$} quantum field
+  theory.
+\newblock {\em Comm. Math. Phys.}, 384(1):1--75, 2021.
+
+\bibitem[HS22]{HS22}
+M. Hairer and R. Steele.
+\newblock The {$\Phi_3^4$} measure has sub-{G}aussian tails.
+\newblock {\em J. Stat. Phys.}, 186(3):Paper No. 38, 25, 2022.
+
+\bibitem[Hya23]{H23}
+R. Hyakuna.
+\newblock Well-posedness for the 1{D} cubic nonlinear {S}chr\"{o}dinger
+  equation in {$L^p$}, {$p> 2$}.
+\newblock {\em Nonlinear Anal.}, 226:Paper No. 113154, 16, 2023.
+
+\bibitem[KMV20]{KMV20}
+R. Killip, J. Murphy, and M. Visan.
+\newblock Invariance of white noise for {K}d{V} on the line.
+\newblock {\em Invent. Math.}, 222(1):203--282, 2020.
+
+\bibitem[KV19]{KV19}
+R. Killip and M. Visan.
+\newblock Kd{V} is well-posed in {$H^{-1}$}.
+\newblock {\em Ann. of Math. (2)}, 190(1):249--305, 2019.
+
+\bibitem[MW20a]{MW20-companion}
+A. Moinat and H. Weber.
+\newblock Local bounds for stochastic reaction diffusion equations.
+\newblock {\em Electron. J. Probab.}, 25:Paper No. 17, 26, 2020.
+
+\bibitem[MW20b]{MW20}
+A. Moinat and H. Weber.
+\newblock Space-time localisation for the dynamic {$\Phi^4_3$} model.
+\newblock {\em Comm. Pure Appl. Math.}, 73(12):2519--2555, 2020.
+
+\bibitem[Sch22]{S22}
+R. Schippa.
+\newblock On smoothing estimates in modulation spaces and the nonlinear
+  {S}chr\"odinger equation with slowly decaying initial data.
+\newblock {\em J. Funct. Anal.}, 282(5):Paper No. 109352, 46, 2022.
+
+\bibitem[Str93]{S93}
+D.~W. Stroock.
+\newblock {\em Probability theory, an analytic view}.
+\newblock Cambridge University Press, Cambridge, 1993.
+
+\bibitem[Ver18]{V18}
+R. Vershynin.
+\newblock {\em High-dimensional probability}, volume~47 of {\em Cambridge
+  Series in Statistical and Probabilistic Mathematics}.
+\newblock Cambridge University Press, Cambridge, 2018.
+
+\end{thebibliography}
