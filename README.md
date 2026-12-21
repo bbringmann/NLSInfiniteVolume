@@ -15,10 +15,10 @@ arXiv version; all theorem, equation and line numbers below refer to it.
 
 ## Main results
 
-For real $3 \le p \le 5$ and the nonlinear Schrödinger equation $i \partial_t u + \partial_x^2 u = |u|^{p-1} u$ on the
-line, the paper constructs the infinite-volume Gibbs measure $\mu$ as the weak limit of the periodic Gibbs measures
-$\mu_{2^n}$ and proves that it is invariant under a global dynamics obtained as the limit of the periodic flows
-(Theorem 1.1). The key probabilistic input is a uniform tail estimate for $\mu_L$ (Theorem 1.3).
+For real $`3 \le p \le 5`$ and the nonlinear Schrödinger equation $`i \partial_t u + \partial_x^2 u = |u|^{p-1} u`$ on the
+line, the paper constructs the infinite-volume Gibbs measure $`\mu`$ as the weak limit of the periodic Gibbs measures
+$`\mu_{2^n}`$ and proves that it is invariant under a global dynamics obtained as the limit of the periodic flows
+(Theorem 1.1). The key probabilistic input is a uniform tail estimate for $`\mu_L`$ (Theorem 1.3).
 
 **Theorem 1.1 (Dynamics)**, [`InfiniteVolume/Frozen/Main/Dynamics.lean`](InfiniteVolume/Frozen/Main/Dynamics.lean):
 
@@ -72,11 +72,11 @@ to the formula it encodes:
 | Theorem 1.3 (Measures) | `InfiniteVolume.gibbs_tail_estimate` |
 | Proposition 3.11 (Coupling) | `InfiniteVolume.exists_gibbs_coupling` |
 | the periodic flow used in Theorem 1.1 | `InfiniteVolume.periodic_flow` |
-| (1.3), the Gaussian free field $g_L$ | `InfiniteVolume.gff`, `InfiniteVolume.gff_series_converges_ae`, `InfiniteVolume.gff_characterization` |
-| (1.4), the Gibbs measure $\mu_L$ | `InfiniteVolume.gibbs`, `InfiniteVolume.gibbsPM`, `InfiniteVolume.gibbs_characterization` |
+| (1.3), the Gaussian free field $`g_L`$ | `InfiniteVolume.gff`, `InfiniteVolume.gff_series_converges_ae`, `InfiniteVolume.gff_characterization` |
+| (1.4), the Gibbs measure $`\mu_L`$ | `InfiniteVolume.gibbs`, `InfiniteVolume.gibbsPM`, `InfiniteVolume.gibbs_characterization` |
 | Lemma 2.7 (Maximum tail estimate) | `InfiniteVolume.maximum_tail_estimate` |
 | Lemma 2.8 (Kolmogorov's continuity theorem) | `InfiniteVolume.kolmogorov_continuity_estimate` |
-| the norms $C^\alpha(I)$ and $C^0_t C^\alpha_x$ | `InfiniteVolume.holderNorm`, `InfiniteVolume.spaceTimeHolderNorm` |
+| the norms $`C^\alpha(I)`$ and $`C^0_t C^\alpha_x`$ | `InfiniteVolume.holderNorm`, `InfiniteVolume.spaceTimeHolderNorm` |
 | solutions of (1.1) on the line, and of the periodic problem (1.2) | `InfiniteVolume.IsDistributionalNLSSolution`, `InfiniteVolume.IsPeriodicNLSSolution` |
 
 ## Status
@@ -98,18 +98,18 @@ specialized or strengthened statement, a different proof route), the difference 
 [`docs/ERRATA-AND-DEVIATIONS.md`](docs/ERRATA-AND-DEVIATIONS.md). It lists **0 errata and 25 deviations**; no
 erratum affects the main results. The deviations a reader comparing the statements will meet first:
 
-- $\mu$ has no standalone definition: Theorem 1.1 holds for every weak limit $\mu$ of $\mu_{2^n}$ in the space of
-  probability measures on $C(\mathbb R, \mathbb C)$, and the Lean form of Proposition 3.11 also asserts that this limit exists (Deviation 3).
-- "The unique global solution" of the periodic equation is a predicate (continuous, $2\pi L$-periodic, with the given
+- $`\mu`$ has no standalone definition: Theorem 1.1 holds for every weak limit $`\mu`$ of $`\mu_{2^n}`$ in the space of
+  probability measures on $`C(\mathbb R, \mathbb C)`$, and the Lean form of Proposition 3.11 also asserts that this limit exists (Deviation 3).
+- "The unique global solution" of the periodic equation is a predicate (continuous, $`2\pi L`$-periodic, with the given
   datum, solving the equation in the sense of space-time distributions); existence, uniqueness and invariance of
-  $\mu_L$ form the separate theorem `InfiniteVolume.periodic_flow` (Deviations 4 and 22).
-- Theorem 1.1 adds two conclusions, measurability of $u$ and $u(0) = \phi$ (Deviation 5), and lets $C'$ and
-  $\eta'$ also depend on $p$ (Deviation 6).
-- Theorem 1.3 holds for every real $L \ge 10$, not only dyadic $L$ (Deviation 10).
+  $`\mu_L`$ form the separate theorem `InfiniteVolume.periodic_flow` (Deviations 4 and 22).
+- Theorem 1.1 adds two conclusions, measurability of $`u`$ and $`u(0) = \phi`$ (Deviation 5), and lets $`C'`$ and
+  $`\eta'`$ also depend on $`p`$ (Deviation 6).
+- Theorem 1.3 holds for every real $`L \ge 10`$, not only dyadic $`L`$ (Deviation 10).
 - Several proofs follow routes other than the paper's (Deviations 14–25).
 
 Where the manuscript relies on results from the literature that are not in Mathlib, the formalization proves them.
-Two of these arguments are written out in [`docs/notes/`](docs/notes/): the periodic flow for real $3 \le p \le 5$
+Two of these arguments are written out in [`docs/notes/`](docs/notes/): the periodic flow for real $`3 \le p \le 5`$
 ([`periodic-flow-strichartz.md`](docs/notes/periodic-flow-strichartz.md)) and the stochastic heat equation used for
 the coupling ([`stochastic-heat-langevin.md`](docs/notes/stochastic-heat-langevin.md)).
 
