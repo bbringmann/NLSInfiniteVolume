@@ -218,10 +218,10 @@ constants, remarks, and formalization notes.
   (product topology). $\mathcal N_s(\varphi):=\big(\sum_n\langle n\rangle^{2s}|\mathcal F_n(\varphi)|^2\big)^{1/2}\in[0,\infty]$.
 - Dyadic blocks: $B_0:=\{n\in\mathbb Z_L:|n|<1\}$, $B_k:=\{n\in\mathbb Z_L:2^{k-1}\le|n|<2^k\}$
   for $k\ge1$; $\Delta_k$ is the Fourier projection onto $B_k$:
-  $\Delta_kf:=\sum_{n\in B_k}\widehat f(n)e_n$. Counting: $\#B_k\le 2^{k+1}(L+1)$ for all $k\ge0$ (for $k\ge1$, $n=m/L$ with $2^{k-1}L\le|m|<2^kL$).
+  $\Delta_kf:=\sum_{n\in B_k}\widehat f(n)e_n$. Counting: $\sharp B_k\le 2^{k+1}(L+1)$ for all $k\ge0$ (for $k\ge1$, $n=m/L$ with $2^{k-1}L\le|m|<2^kL$).
 - Truncation: $N$ always denotes a dyadic number $N=2^K$, $K\in\mathbb N_0$;
   $S_N:=\{n\in\mathbb Z_L:|n|\lt N\}=\bigcup_{k\le K}B_k$, $E_N:=\mathrm{span}\{e_n:n\in S_N\}$
-  (finite-dimensional, $d_N:=\#S_N\le 2NL+1$), $P_N:=\sum_{k=0}^K\Delta_k$ the orthogonal
+  (finite-dimensional, $d_N:=\sharp S_N\le 2NL+1$), $P_N:=\sum_{k=0}^K\Delta_k$ the orthogonal
   projection onto $E_N$. $P_N$ is defined on $L^1(\mathbb T_L)$ and on $C(\mathbb R;\mathbb C)$
   by $P_N\varphi:=\sum_{n\in S_N}\mathcal F_n(\varphi)e_n$. Limits "$N\to\infty$" are along
   dyadic $N$.
@@ -512,9 +512,9 @@ $|n|^{2s}\le\langle n\rangle^{2s}\le1+|n|^{2s}$ (subadditivity of $r\mapsto r^s$
 
 **Lemma 2.4 (Bernstein by Cauchy–Schwarz).** Let $f$ have Fourier support in a finite set
 $S\subseteq\{n\in\mathbb Z_L:|n|\lt M\}$, $M\ge1$. Then
-$$\|f\|_\infty\le(2\pi L)^{-1/2}(\#S)^{1/2}\|f\|_2,\qquad
+$$\|f\|_\infty\le(2\pi L)^{-1/2}(\sharp S)^{1/2}\|f\|_2,\qquad
 \|f\|_\infty^4\le(2\pi L)^{-1}(4ML+1)\,\|f\|_4^4,\qquad
-\|\partial_xf\|_\infty\le M(2\pi L)^{-1/2}(\#S)^{1/2}\|f\|_2 .$$
+\|\partial_xf\|_\infty\le M(2\pi L)^{-1/2}(\sharp S)^{1/2}\|f\|_2 .$$
 
 *Proof.* By Lemma 2.1(d), $|f(x)|\le(2\pi L)^{-1/2}\sum_{n\in S}|\widehat f(n)|$; apply
 Cauchy–Schwarz and SF1. The third bound is the same with the extra factor $|n|\lt M$. For the
@@ -557,7 +557,7 @@ C_B(\ell):=\frac{2L(4L+1)(2L+1)^2}{(2\pi L)^3}\Big(\frac{\ell}{2\pi L^2}+1\Big).
 
 *Proof.* Continuity: $S(t)f$ is jointly continuous and periodic in $x$ (Lemma 2.2(c)). For
 each $t$, $S(t)f$ has Fourier support in $S$ and $\|S(t)f\|_2=\|f\|_2$. Lemma 2.4 (first and
-second bounds, $\#S\le2ML+1$) gives
+second bounds, $\sharp S\le2ML+1$) gives
 $$\|S(t)f\|_\infty^8=\|S(t)f\|_\infty^4\cdot\|S(t)f\|_\infty^4
 \le\frac{(4ML+1)(2ML+1)^2}{(2\pi L)^3}\,\|f\|_2^4\,\|S(t)f\|_4^4
 \le M^3\frac{(4L+1)(2L+1)^2}{(2\pi L)^3}\,\|f\|_2^4\,\|S(t)f\|_4^4 .$$
@@ -1030,7 +1030,7 @@ $P_N\varphi\to\varphi$ uniformly on $\mathbb R$ as $N\to\infty$.
 
 *Proof.* $\Delta_k\varphi(x)=\sum_{n\in B_k}\gamma_n\langle n\rangle^{-1}e_n(x)$; by SF6(b) its real and imaginary
 parts are $N(0,v_k)$ with $v_k=(2\pi L)^{-1}\sum_{n\in B_k}\langle n\rangle^{-2}$. For $k\ge1$,
-$\langle n\rangle\ge2^{k-1}$ on $B_k$ and $\#B_k\le2^{k+1}(L+1)$, so $v_k\le2^{-k}\cdot4(L+1)/(\pi L)$; for
+$\langle n\rangle\ge2^{k-1}$ on $B_k$ and $\sharp B_k\le2^{k+1}(L+1)$, so $v_k\le2^{-k}\cdot4(L+1)/(\pi L)$; for
 $k=0$, $v_0\le(2L+1)/(2\pi L)$, which obeys the same bound. By SF6(a),
 $\mathbb P(|Z|\gt \lambda)\le\mathbb P(|\mathrm{Re}Z|\gt \lambda/\sqrt2)+\mathbb P(|\mathrm{Im}Z|\gt \lambda/\sqrt2)\le4e^{-\lambda^2/(4v_k)}$.
 The $\mu_L$ bound follows from $\mu_L\le\mathcal Z_L^{-1}\mathfrak g_L$.
@@ -1213,14 +1213,14 @@ Corollary 8.2 each $\varphi\mapsto\Delta_kU(\varphi)(t,x)$ is Borel on $A_{\rm g
 
 *Step 2 (time Hölder and spatial Lipschitz bounds).* Let $m_T:=\sup_{|t|\le T}\|u(t)\|_2\lt \infty$ and
 $\Lambda_T:=\int_{-T}^T\|\tilde u(r)\|_\infty^8\,\mathrm dr\lt \infty$ ($u\in Y([-T,T])$). Let
-$C_L':=(2(L+1)/(2\pi L))^{1/2}$, so that $(2\pi L)^{-1/2}(\#B_k)^{1/2}\le C_L'2^{k/2}$. For $s,t\in[-T,T]$ with
+$C_L':=(2(L+1)/(2\pi L))^{1/2}$, so that $(2\pi L)^{-1/2}(\sharp B_k)^{1/2}\le C_L'2^{k/2}$. For $s,t\in[-T,T]$ with
 $|t-s|\le1$ and $x,y\in\mathbb R$:
 $$|\Delta_ku(t,x)-\Delta_ku(s,x)|\le C_L'2^{k/2}m_T\big(4^k|t-s|+(1+\Lambda_T)|t-s|^{1/2}\big),\qquad
 |\Delta_ku(t,x)-\Delta_ku(t,y)|\le C_L'2^{3k/2}m_T|x-y| .$$
 Indeed, by Lemma 5.6, $|\widehat{u(t)}(n)-\widehat{u(s)}(n)|\le\big|\int_s^t(n^2|\widehat{u(r)}(n)|+|\widehat G(r,n)|)\,\mathrm dr\big|$; sum over
 $n\in B_k$ with $|e_n|=(2\pi L)^{-1/2}$ and use Cauchy–Schwarz in $n$:
-$\sum_{B_k}n^2|\widehat{u(r)}(n)|\le4^k(\#B_k)^{1/2}m_T$ and
-$\sum_{B_k}|\widehat G(r,n)|\le(\#B_k)^{1/2}\|F(\tilde u(r))\|_2\le(\#B_k)^{1/2}m_T\|\tilde u(r)\|_\infty^{p-1}$; finally
+$\sum_{B_k}n^2|\widehat{u(r)}(n)|\le4^k(\sharp B_k)^{1/2}m_T$ and
+$\sum_{B_k}|\widehat G(r,n)|\le(\sharp B_k)^{1/2}\|F(\tilde u(r))\|_2\le(\sharp B_k)^{1/2}m_T\|\tilde u(r)\|_\infty^{p-1}$; finally
 $\int_s^t\|\tilde u\|_\infty^{p-1}\le|t-s|^\theta\Lambda_T^{(p-1)/8}\le|t-s|^{1/2}(1+\Lambda_T)$. The last
 inequality is the one place in this document where $p\le5$ is used: $|t-s|^\theta\le|t-s|^{1/2}$ for
 $|t-s|\le1$ requires $\theta\ge\frac12$, i.e. $p\le5$, while $\Lambda_T^{(p-1)/8}\le1+\Lambda_T$ needs only
@@ -1228,13 +1228,13 @@ $p\le9$ (see the Remark at the end of §4). The spatial bound is Lemma 2.4
 (third bound, $M=2^k$) and $\|\Delta_ku(t)\|_2\le m_T$.
 
 *Step 3 (grids).* Let $\Gamma_{k,T}$ be the product of an equally spaced grid in $[-T,T]$ of mesh
-$\le2^{-8k}$ and one in $[0,2\pi L]$ of mesh $\le2^{-4k}$; $\#\Gamma_{k,T}\le(2T2^{8k}+1)(2\pi L2^{4k}+1)\le C_{L,T}2^{12k}$.
+$\le2^{-8k}$ and one in $[0,2\pi L]$ of mesh $\le2^{-4k}$; $\sharp \Gamma_{k,T}\le(2T2^{8k}+1)(2\pi L2^{4k}+1)\le C_{L,T}2^{12k}$.
 By Step 2,
 $$\sup_{[-T,T]\times[0,2\pi L]}|\Delta_ku|\le\max_{\Gamma_{k,T}}|\Delta_ku|+3C_L'm_T(1+\Lambda_T)2^{-5k/2}.$$
 
 *Step 4 (Borel–Cantelli via invariance).* The sets
 $E_{k,T}:=\{\varphi\in A_{\rm glob}:\max_{\Gamma_{k,T}}|\Delta_kU(\varphi)|>2^{-k/4}\}$ are Borel and, by Corollary 9.2,
-$\mu_L(E_{k,T})\le\#\Gamma_{k,T}\cdot4\mathcal Z_L^{-1}e^{-2^{k/2}/C_*}\le4\mathcal Z_L^{-1}C_{L,T}2^{12k}e^{-2^{k/2}/C_*}$,
+$\mu_L(E_{k,T})\le\sharp \Gamma_{k,T}\cdot4\mathcal Z_L^{-1}e^{-2^{k/2}/C_*}\le4\mathcal Z_L^{-1}C_{L,T}2^{12k}e^{-2^{k/2}/C_*}$,
 which is summable in $k$. By SF7, for $\mu_L$-a.e. $\varphi\in A_{\rm glob}$ only finitely many $E_{k,T}$ occur, and then
 Step 3 gives $s_T(\varphi)\lt \infty$ (each of the finitely many exceptional terms is finite by continuity).
 Intersecting over $T\in\mathbb N$, $\mu_L(A)=1$.
@@ -1394,7 +1394,7 @@ from (G): translation by $y$ multiplies $\gamma_n$ by $e^{iny}$, and $V$ is tran
 | Constant | Defined in | Depends on |
 |---|---|---|
 | $\theta=1-\frac{p-1}8$, $\gamma=(p-1)/\theta$ | §1.1, §5 | $p$ ($\theta\ge\frac12$ iff $p\le5$; used in Prop. 10.1, Step 2) |
-| $d_N=\#S_N\le2NL+1$ (also the bound $\|P_N\|_{C(\mathbb T_L)\to C(\mathbb T_L)}\le d_N$) | §1.1, Lemma 4.4 | $L$; and $N$ |
+| $d_N=\sharp S_N\le2NL+1$ (also the bound $\|P_N\|_{C(\mathbb T_L)\to C(\mathbb T_L)}\le d_N$) | §1.1, Lemma 4.4 | $L$; and $N$ |
 | $c_1,c_2$ | Lemma 2.3 | $\sigma$ (not on $L$) |
 | $C_B(\ell)$ | Lemma 3.2 | $L,\ell$ |
 | $C_S(\ell)$ | Lemma 3.3 | $L,\sigma,\ell$ |

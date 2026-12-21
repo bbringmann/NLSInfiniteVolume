@@ -690,7 +690,7 @@ There is a universal constant $C_0$ ($C_0\le150$ works) such that:
 *Proof.* For $m\ge0$ and $d=(t,x)\in G_{m+1}$ let $\pi_m(d)\in G_m$ be obtained by rounding $t-t_0$ down to
 $4^{-m}\mathbb Z$ and $x-x_0$ down to $2^{-m}\mathbb Z$. Then $|t-\pi_m(d)_t|<4^{-m}$, $|x-\pi_m(d)_x|<2^{-m}$, so
 $\mathbb E|X(d)-X(\pi_md)|^2\le2A2^{-m}$. Let $Y_m:=\max_{d\in G_{m+1}}|X(d)-X(\pi_md)|$ and $Y_{-1}:=\max_{c\in G_0}|X(c)|$.
-Since $\#G_n\le(2\cdot4^n)(2\cdot2^n)=2^{3n+2}$ and $\mathbb E|X(c)|^2\le2A\cdot2+2A=6A$ for the four corners $c\in G_0$,
+Since $\sharp G_n\le(2\cdot4^n)(2\cdot2^n)=2^{3n+2}$ and $\mathbb E|X(c)|^2\le2A\cdot2+2A=6A$ for the four corners $c\in G_0$,
 Lemma S3.3 gives, for $q\ge1$ (using $\sqrt{q+a}\le\sqrt q\sqrt{1+a}$):
 $$\|Y_{-1}\|_q\le6\sqrt{6A}\sqrt{q+\log4},\qquad\|Y_m\|_q\le6\sqrt{2A}\,2^{-m/2}\sqrt{q+(3m+5)\log2}.$$
 Every $d\in G_n$ is joined to $G_0$ by the chain $d,\pi_{n-1}(d),\pi_{n-2}\pi_{n-1}(d),\dots$, so
@@ -1305,7 +1305,7 @@ $S(t)=S_1(t)=e^{t(\partial_x^2-1)}$ and the Duhamel operator $\mathcal D_1$ are 
 $\mathcal D_1G(t,x)=\int_0^t(S(t-s)G(s))(x)\,\mathrm ds$. $F(z)=|z|^{p-1}z$, $V_p(z):=|z|^{p+1}/(p+1)$, and
 $V(f):=\int_{-\pi L}^{\pi L}V_p(f)\,\mathrm dx$ (for periodic $f$ the Lean `gibbsPotential p L`). *Galerkin truncation*
 (following PF, to reuse its Lean objects): $\mathcal I_N:=\{n\in\mathbb Z_L:|n|\lt N\}$ (Lean `modes L N` via $k=Ln$),
-$d_N:=\#\mathcal I_N\le2NL+1$, and the Galerkin projection $\Pi_Nf:=\sum_{n\in\mathcal I_N}\widehat f(n)e_n$ (PF's $P_N$, Lean
+$d_N:=\sharp \mathcal I_N\le2NL+1$, and the Galerkin projection $\Pi_Nf:=\sum_{n\in\mathcal I_N}\widehat f(n)e_n$ (PF's $P_N$, Lean
 `proj L N`; renamed because Part I's $P_M$ is the periodization of test functions); limits $N\to\infty$ are along
 dyadic $N=2^j$ ($j\in\mathbb N_0$). Two numbers recur:
 $$\delta_N:=\sum_{n\in\mathbb Z_L\setminus\mathcal I_N}\lambda_n^{-1},\qquad\sigma_N^2:=(2\pi L)^{-1}\delta_N;\qquad\delta_N,\sigma_N\to0\ (N\to\infty),$$
