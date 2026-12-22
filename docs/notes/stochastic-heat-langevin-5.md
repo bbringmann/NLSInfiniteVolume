@@ -171,13 +171,13 @@ suffices that $`\mu_LP^L_t`$ and $`\mu_L`$ have the same coefficient-vector law 
 Lipschitz tests) that for every finite $`J\subset\mathbb Z_L`$ and bounded Lipschitz $`f:\mathbb C^J\to\mathbb R`$, with
 $`\widehat g_J:=(\widehat g(n))_{n\in J}`$,
 ```math
-\mathbb E_{\bar{\mathbb P}}\big[\varsigma_L(\Phi)f(\widehat{\psi(t)}_J)\big]=\mathbb E_{\bar{\mathbb P}}\big[\varsigma_L(\Phi)f(\widehat\Phi_J)\big]\ \Big(=\int f(\widehat{\varphi_0}_J)\,\mu_L(\mathrm d\varphi_0)\Big). \tag{9.1}
+\mathbb E_{\bar{\mathbb P}}\big[\varsigma_L(\Phi)f(\widehat{\psi(t)}_J)\big]=\mathbb E_{\bar{\mathbb P}}\big[\varsigma_L(\Phi)f(\widehat\Phi_J)\big]\ \Big(=\int f(\widehat{\varphi_0}_J)\,\mu_L(\mathrm d\varphi_0)\Big).\qquad(9.1)
 ```
 *Step 3 (Galerkin identity).* For dyadic $`N`$ with $`J\subseteq\mathcal I_N`$, Corollary S8.7 with $`\upsilon(a):=f((a_n)_{n\in J})`$
 (note $`\widehat{\psi_N(t)}(n)=a_n(t)`$ and $`\widehat\Phi(n)=a_{0,n}`$ for $`n\in\mathcal I_N`$; the $`a`$, $`\psi_N`$ of the setting are those of
 Corollary S8.7) gives
 ```math
-\mathbb E_{\bar{\mathbb P}}\big[\varsigma_N(\Phi)f(\widehat{\psi_N(t)}_J)\big]=\mathbb E_{\bar{\mathbb P}}\big[\varsigma_N(\Phi)f(\widehat\Phi_J)\big]. \tag{9.2}
+\mathbb E_{\bar{\mathbb P}}\big[\varsigma_N(\Phi)f(\widehat{\psi_N(t)}_J)\big]=\mathbb E_{\bar{\mathbb P}}\big[\varsigma_N(\Phi)f(\widehat\Phi_J)\big].\qquad(9.2)
 ```
 *Step 4 (limit).* $`\big|\mathbb E[\varsigma_Nf(\widehat{\psi_N(t)}_J)]-\mathbb E[\varsigma_Lf(\widehat{\psi(t)}_J)]\big|\le\|f\|_\infty\mathbb E_{\mathfrak g_L}|\varsigma_N-\varsigma_L|+\mathsf Z_L^{-1}\mathbb E|f(\widehat{\psi_N(t)}_J)-f(\widehat{\psi(t)}_J)|`$.
 The first term tends to $`0`$ by PF Lemma 7.3(b) (Lean `truncGibbs_tendsto_gibbs`), the second by Proposition

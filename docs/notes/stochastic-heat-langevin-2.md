@@ -284,7 +284,7 @@ most $`-2^{-p}|v|^{p+1}+(1+2^p)|z|^{p+1}`$. (f) By (a). $`\square`$
 
 **Definition S4.2 (mild solution).** Let $`T\gt 0`$, $`\varphi\in X`$, $`z\in C([0,T];X)`$. A *mild solution on* $`[0,T]`$ of
 ```math
-\partial_tv=\partial_x^2v-v-F(v+z),\qquad v(0)=\varphi,\tag{4.1}
+\partial_tv=\partial_x^2v-v-F(v+z),\qquad v(0)=\varphi,\qquad(4.1)
 ```
 is $`v\in C([0,T];X)`$ with $`v=S(\cdot)\varphi-\mathcal D_1[F\circ(v+z)]`$ on $`[0,T]`$. For $`z\in C([0,\infty);X)`$ a mild solution on
 $`[0,\infty)`$ is a $`v\in C([0,\infty);X)`$ that is a mild solution on every $`[0,T]`$. (For $`\beta=0`$, (4.1) with $`z=z_L`$ is the
@@ -330,7 +330,7 @@ $`\Psi_M`$ is continuous, $`\Psi_M(\varphi,z)(0)=\varphi`$, $`\tau_a\Psi_M(\varp
 depends only on $`(\varphi,z|_{[0,T]})`$, $`\psi=\Psi_M(\varphi,z)`$ satisfies $`\psi(t)=S(t)\varphi+z(t)-\mathcal D_1[F\circ\psi](t)`$, and for every
 $`s\ge0`$
 ```math
-\Psi_M(\varphi,z)(s+\cdot)=\Psi_M\big(\Psi_M(\varphi,z)(s),\,z^{(s)}\big),\qquad z^{(s)}(t):=z(s+t)-S(t)z(s),\tag{4.2}
+\Psi_M(\varphi,z)(s+\cdot)=\Psi_M\big(\Psi_M(\varphi,z)(s),\,z^{(s)}\big),\qquad z^{(s)}(t):=z(s+t)-S(t)z(s),\qquad(4.2)
 ```
 where $`z\mapsto z^{(s)}`$ is a continuous map $`\mathcal Z_M\to \mathcal Z_M`$. Moreover, for $`\psi\in\mathcal P_M`$ and $`t\gt 0`$ the Duhamel
 integrand $`(s,x)\mapsto(S(t-s)F(\psi(s)))(x)`$ is continuous on $`[0,t]\times\mathbb R`$, in particular Borel on $`[0,t)\times\mathbb R`$, and

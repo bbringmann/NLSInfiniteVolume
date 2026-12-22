@@ -163,7 +163,7 @@ or $`\mathbb R`$). $`Q`$ denotes either $`\mathrm{Id}`$ or $`P_N`$ for a dyadic 
 $`u:J\to H^\sigma`$ is a *$`Q`$-strong solution on $`J`$ with* $`u(t_0)=\psi`$ if $`u|_I\in Y(I)`$ for every
 nonempty compact interval $`I\subseteq J`$ (singletons included, Definition 3.4) and, for all $`t\in J`$,
 ```math
-u(t)=S(t-t_0)\psi-i\int_{t_0}^tS(t-s)\,QF(\tilde u(s))\,\mathrm ds, \tag{D}
+u(t)=S(t-t_0)\psi-i\int_{t_0}^tS(t-s)\,QF(\tilde u(s))\,\mathrm ds,\qquad(\mathrm{D})
 ```
 where $`\tilde u`$ is the $`C`$-representative (the representatives on different compact $`I`$ agree
 a.e. on overlaps, so $`\tilde u`$ is defined a.e. on $`J`$; the integral exists by Lemma 4.4(a) applied
@@ -179,7 +179,7 @@ and, for $`K\ge1`$,
 ```
 Then, for every interval $`I`$ with $`|I|\le2\delta(K)`$,
 ```math
-C_1C_N|I|^\theta(4C_1K)^{p-1}\le\tfrac12. \tag{⋆}
+C_1C_N|I|^\theta(4C_1K)^{p-1}\le\tfrac12.\qquad(\star)
 ```
 ($`c_0`$, hence $`\delta`$, depends only on $`(p,L,\sigma)`$ and $`K`$.)
 
@@ -464,7 +464,7 @@ $`\|\varphi\|_{H^\sigma}=\mathcal N_\sigma(\varphi)`$ and $`\|P_N\varphi-\varphi
 
 **Proposition 8.1 (good sets).** Let $`T\ge1`$ and $`\varepsilon\in(0,1]`$. Choose $`K=K(T,\varepsilon)\ge1`$ so large that
 ```math
-\big(2T\max\{1,c_0^{-1}K^\gamma\}+3\big)\cdot2\mathcal Z_L^{-1}C_G\,e^{-K^2/4}\le\varepsilon \tag{8.1}
+\big(2T\max\{1,c_0^{-1}K^\gamma\}+3\big)\cdot2\mathcal Z_L^{-1}C_G\,e^{-K^2/4}\le\varepsilon\qquad(8.1)
 ```
 (possible because the left side tends to $`0`$ as $`K\to\infty`$). Let $`\delta:=\delta(K)`$, $`J:=\lceil T/\delta\rceil`$,
 and for dyadic $`N`$

@@ -126,7 +126,7 @@ $`\mathcal T^{\rm q}_{\sqrt{2h}}(q,\xi)=q+\sqrt{2h}\,\xi-h\nabla U(q)+r`$ with $
 **Lemma S7.6 (the pathwise Langevin equation).** Assume (U1), (U3), (U4). For every $`q_0\in E`$ and every
 $`w\in C([0,\infty);E)`$ there is a unique $`q\in C([0,\infty);E)`$ with
 ```math
-q(t)=q_0+w(t)-\int_0^t\nabla U(q(s))\,\mathrm ds\qquad\text{for all }t\ge0, \tag{7.1}
+q(t)=q_0+w(t)-\int_0^t\nabla U(q(s))\,\mathrm ds\qquad\text{for all }t\ge0,\qquad(7.1)
 ```
 and $`|q(t)-w(t)|\le e^{K_Ut}|q_0|+\int_0^te^{K_U(t-s)}|\nabla U(w(s))|\,\mathrm ds`$. The solution map
 $`\mathrm{Lan}_U:E\times C([0,\infty);E)\to C([0,\infty);E)`$, $`(q_0,w)\mapsto q`$, is continuous
@@ -282,7 +282,7 @@ Then: (a) $`U_N\in C^2(E_N)`$ and $`\nabla U_N(a)=\big(\lambda_na_n+\widehat{F(\
 
 *Proof.* For continuous periodic $`f`$ and $`b\in E_N`$, with $`c:=(\widehat f(n))_{n\in\mathcal I_N}`$,
 ```math
-\mathrm{Re}\int_{-\pi L}^{\pi L}f\,\overline{\check b}\,\mathrm dx=\mathrm{Re}\sum_{n\in\mathcal I_N}\widehat f(n)\,\overline{b_n}=\langle c,b\rangle,\qquad|c|\le\|f\|_{L^2}\ \text{(Bessel)}. \tag{8.1}
+\mathrm{Re}\int_{-\pi L}^{\pi L}f\,\overline{\check b}\,\mathrm dx=\mathrm{Re}\sum_{n\in\mathcal I_N}\widehat f(n)\,\overline{b_n}=\langle c,b\rangle,\qquad|c|\le\|f\|_{L^2}\ \text{(Bessel)}.\qquad(8.1)
 ```
 (a) The quadratic part has gradient $`(\lambda_na_n)_n`$. The map $`(a,x)\mapsto V_p(\check a(x))`$ is $`C^2`$ in $`a`$ with
 derivatives continuous in $`(a,x)`$ (Lemma S8.1(d); $`\check a(x)`$ is linear in $`a`$ and continuous in $`x`$), so
@@ -356,7 +356,7 @@ $`a:=\mathrm{Lan}_N(a_0,\sqrt2B^{(N)}(\omega))`$, where $`\mathrm{Lan}_N:=\mathr
 (Lemma S7.6, admissible by Lemma S8.2), and $`\psi_N(t):=(a(t))^\vee\in\Pi_NC_{{\rm per},L}`$. Then:
 (a) for all $`t\ge0`$ and $`n\in\mathcal I_N`$,
 ```math
-a_n(t)=a_{0,n}+\sqrt2\beta_n(t)-\int_0^t\big[\lambda_na_n(s)+\widehat{F(\psi_N(s))}(n)\big]\,\mathrm ds ; \tag{8.2}
+a_n(t)=a_{0,n}+\sqrt2\beta_n(t)-\int_0^t\big[\lambda_na_n(s)+\widehat{F(\psi_N(s))}(n)\big]\,\mathrm ds ;\qquad(8.2)
 ```
 (b) if moreover $`\omega\in\Omega_0`$ ([R3]), then $`v_N(t):=\big(a(t)-(z_n(t))_{n\in\mathcal I_N}\big)^\vee`$ is $`C^1`$ in $`t`$, satisfies
 ```math

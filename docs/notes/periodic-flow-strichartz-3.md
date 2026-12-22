@@ -80,7 +80,7 @@ $`|t|\le T_0`$, and commutes with $`\partial_t,\partial_x`$. For every $`g\in C(
 $`\int_{\mathbb R}g(t,x)\psi(t,x)\,\mathrm dx=\int_0^{2\pi L}g(t,x)\psi^{\rm per}(t,x)\,\mathrm dx`$ (split $`\mathbb R`$ into periods). So the weak
 formulation is equivalent to
 ```math
-\int_{\mathbb R}\int_0^{2\pi L}w\,(-i\partial_t\psi^{\rm per}+\partial_x^2\psi^{\rm per})\,\mathrm dx\,\mathrm dt=\int_{\mathbb R}\int_0^{2\pi L}F(w)\,\psi^{\rm per}\,\mathrm dx\,\mathrm dt. \tag{10.1}
+\int_{\mathbb R}\int_0^{2\pi L}w\,(-i\partial_t\psi^{\rm per}+\partial_x^2\psi^{\rm per})\,\mathrm dx\,\mathrm dt=\int_{\mathbb R}\int_0^{2\pi L}F(w)\,\psi^{\rm per}\,\mathrm dx\,\mathrm dt.\qquad(10.1)
 ```
 Let $`b_n(t):=\mathcal F_n(\psi^{\rm per}(t,\cdot))`$. Then $`b_n\in C_c^\infty(\mathbb R)`$, $`b_n'=\mathcal F_n(\partial_t\psi^{\rm per})`$,
 $`\mathcal F_n(\partial_x^2\psi^{\rm per})=-n^2b_n`$, and (integrating by parts in $`x`$ four times)
